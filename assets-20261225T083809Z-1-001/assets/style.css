@@ -1,0 +1,379 @@
+/* ============================================================================
+   ESTATELY — Smart House Price Prediction System
+   Luxury Real-Estate SaaS Design Tokens & Component Styles
+   ============================================================================ */
+
+:root {
+    --est-bg: #F7F8F5;
+    --est-surface: #FFFFFF;
+    --est-primary: #163D32;
+    --est-secondary: #2E705B;
+    --est-sage: #DDE9DF;
+    --est-sage-soft: #EEF4EF;
+    --est-text: #202B26;
+    --est-muted: #77827B;
+    --est-border: #E5EAE5;
+}
+
+/* Global canvas & typography */
+html, body, .stApp {
+    background-color: var(--est-bg);
+    color: var(--est-text);
+    font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.main .block-container {
+    max-width: 1240px;
+    padding-top: 1.75rem;
+    padding-bottom: 3rem;
+}
+
+h1, h2, h3 {
+    color: var(--est-text);
+    letter-spacing: -0.02em;
+}
+
+/* Sidebar styling */
+section[data-testid="stSidebar"] {
+    background-color: var(--est-surface);
+    border-right: 1px solid var(--est-border);
+}
+
+section[data-testid="stSidebar"] .block-container {
+    padding-top: 1.15rem;
+    padding-bottom: 1.25rem;
+}
+
+.est-brand {
+    padding: 0.35rem 0.25rem 0.9rem 0.25rem;
+    border-bottom: 1px solid var(--est-border);
+    margin-bottom: 0.95rem;
+}
+
+.est-brand-mark {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    color: var(--est-primary);
+}
+
+.est-brand-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    background-color: var(--est-primary);
+    display: inline-block;
+}
+
+.est-brand-sub {
+    font-size: 0.78rem;
+    color: var(--est-muted);
+    margin-top: 0.2rem;
+    font-weight: 500;
+}
+
+.est-nav-group {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--est-muted);
+    margin: 0.9rem 0 0.3rem 0.2rem;
+}
+
+/* Sidebar navigation buttons */
+section[data-testid="stSidebar"] .stButton > button {
+    justify-content: flex-start !important;
+    text-align: left !important;
+    border-radius: 9px;
+    padding: 0.48rem 0.75rem;
+    font-size: 0.88rem;
+    font-weight: 500;
+    border: 1px solid transparent;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+section[data-testid="stSidebar"] .stButton > button > div {
+    width: 100%;
+    justify-content: flex-start !important;
+    text-align: left !important;
+}
+
+section[data-testid="stSidebar"] .stButton > button[kind="secondary"] {
+    background-color: transparent;
+    color: var(--est-text);
+}
+
+section[data-testid="stSidebar"] .stButton > button[kind="secondary"]:hover {
+    background-color: var(--est-sage-soft);
+    border-color: var(--est-border);
+    color: var(--est-primary);
+}
+
+section[data-testid="stSidebar"] .stButton > button[kind="primary"] {
+    background-color: var(--est-sage);
+    color: var(--est-primary);
+    border: 1px solid var(--est-secondary);
+    border-left: 4px solid var(--est-primary);
+    font-weight: 700;
+}
+
+.est-sidebar-card {
+    background-color: var(--est-bg);
+    border: 1px solid var(--est-border);
+    border-left: 3px solid var(--est-primary);
+    border-radius: 10px;
+    padding: 0.75rem 0.9rem;
+    margin-top: 0.75rem;
+    font-size: 0.82rem;
+    color: var(--est-text);
+}
+
+.est-sidebar-price {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--est-primary);
+    margin: 0.15rem 0;
+}
+
+/* Hero & Page Headers */
+.est-hero {
+    background-color: var(--est-surface);
+    border: 1px solid var(--est-border);
+    border-radius: 16px;
+    padding: 2rem 2.2rem;
+    box-shadow: 0 2px 12px rgba(22, 61, 50, 0.04);
+    margin-bottom: 1.5rem;
+}
+
+.est-eyebrow {
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--est-secondary);
+    margin-bottom: 0.45rem;
+}
+
+.est-hero-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--est-primary);
+    margin: 0 0 0.65rem 0;
+}
+
+.est-hero-subtitle {
+    font-size: 1.03rem;
+    line-height: 1.55;
+    color: var(--est-muted);
+    margin: 0 0 1.1rem 0;
+}
+
+.est-page-header {
+    padding-bottom: 0.85rem;
+    margin-bottom: 1.35rem;
+    border-bottom: 1px solid var(--est-border);
+}
+
+.est-page-title {
+    font-size: 1.85rem;
+    font-weight: 700;
+    color: var(--est-primary);
+    margin: 0 0 0.25rem 0;
+}
+
+.est-page-subtitle {
+    font-size: 0.96rem;
+    color: var(--est-muted);
+    margin: 0;
+}
+
+/* Section headings */
+.est-section-head {
+    margin: 1.4rem 0 0.85rem 0;
+}
+
+.est-section-title {
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--est-text);
+    margin: 0;
+}
+
+.est-section-sub {
+    font-size: 0.88rem;
+    color: var(--est-muted);
+    margin-top: 0.2rem;
+}
+
+/* KPI Cards */
+.est-kpi-card {
+    background-color: var(--est-surface);
+    border: 1px solid var(--est-border);
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+    box-shadow: 0 1px 6px rgba(22, 61, 50, 0.04);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    margin-bottom: 0.65rem;
+}
+
+.est-kpi-card:hover {
+    border-color: var(--est-secondary);
+    box-shadow: 0 4px 14px rgba(22, 61, 50, 0.07);
+}
+
+.est-kpi-card.highlight {
+    background-color: var(--est-sage-soft);
+    border-color: var(--est-sage);
+}
+
+.est-kpi-label {
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--est-muted);
+    margin-bottom: 0.35rem;
+}
+
+.est-kpi-value {
+    font-size: 1.48rem;
+    font-weight: 700;
+    color: var(--est-primary);
+    line-height: 1.2;
+}
+
+.est-kpi-sub {
+    font-size: 0.78rem;
+    color: var(--est-muted);
+    margin-top: 0.28rem;
+}
+
+/* Metric Badges */
+.est-badge {
+    display: inline-block;
+    background-color: var(--est-sage);
+    color: var(--est-primary);
+    border: 1px solid #C8DACB;
+    border-radius: 999px;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    margin-right: 0.45rem;
+    margin-bottom: 0.4rem;
+}
+
+/* Prediction Result Card */
+.est-prediction-card {
+    background-color: var(--est-surface);
+    border: 1px solid var(--est-secondary);
+    border-top: 4px solid var(--est-primary);
+    border-radius: 14px;
+    padding: 1.5rem 1.65rem;
+    box-shadow: 0 4px 18px rgba(22, 61, 50, 0.07);
+    margin-bottom: 1rem;
+}
+
+.est-prediction-price {
+    font-size: 2.55rem;
+    font-weight: 800;
+    color: var(--est-primary);
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+    margin: 0.35rem 0 0.65rem 0;
+}
+
+.est-prediction-meta {
+    font-size: 0.88rem;
+    color: var(--est-muted);
+    line-height: 1.5;
+}
+
+/* Visualization & Surface Containers */
+.est-surface-card {
+    background-color: var(--est-surface);
+    border: 1px solid var(--est-border);
+    border-radius: 14px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 1px 6px rgba(22, 61, 50, 0.03);
+    margin-bottom: 1rem;
+}
+
+.est-chart-caption {
+    font-size: 0.86rem;
+    color: var(--est-muted);
+    background-color: var(--est-bg);
+    border-left: 3px solid var(--est-secondary);
+    padding: 0.55rem 0.85rem;
+    border-radius: 0 8px 8px 0;
+    margin-top: 0.15rem;
+    margin-bottom: 1.1rem;
+}
+
+/* Empty State */
+.est-empty-state {
+    background-color: var(--est-surface);
+    border: 1px dashed #B9C8BC;
+    border-radius: 14px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    margin: 0.5rem 0 1.2rem 0;
+}
+
+.est-empty-title {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--est-primary);
+    margin-bottom: 0.35rem;
+}
+
+.est-empty-msg {
+    font-size: 0.9rem;
+    color: var(--est-muted);
+    max-width: 520px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+/* Primary action buttons in main content */
+.main .stButton > button[kind="primary"] {
+    background-color: var(--est-primary);
+    border-color: var(--est-primary);
+    color: #FFFFFF;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.main .stButton > button[kind="primary"]:hover {
+    background-color: var(--est-secondary);
+    border-color: var(--est-secondary);
+}
+
+.main .stButton > button[kind="secondary"] {
+    background-color: var(--est-surface);
+    border: 1px solid var(--est-border);
+    color: var(--est-primary);
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.main .stButton > button[kind="secondary"]:hover {
+    background-color: var(--est-sage-soft);
+    border-color: var(--est-secondary);
+}
+
+/* Form sections */
+.est-form-section {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--est-secondary);
+    padding: 0.45rem 0 0.25rem 0;
+    border-bottom: 1px solid var(--est-border);
+    margin: 0.5rem 0 0.75rem 0;
+}
